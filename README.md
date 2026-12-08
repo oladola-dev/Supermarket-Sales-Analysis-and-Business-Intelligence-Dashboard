@@ -445,5 +445,5 @@ ________________________________________
 PROJECT AUTHOR
 Olalekan Olayinka Daniel
 Data Analytics | Mathematics | Business Intelligence
-GitHub: https://github.com/oladola-dev
+GitHub: https://github.com/oladola-dev/Supermarket-Sales-Analysis-and-Business-Intelligence-Dashboard
 LinkedIn: https://linkedin.com/in/olalekan-olayinka-206135194
